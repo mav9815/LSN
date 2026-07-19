@@ -1,0 +1,9 @@
+N_GENI                  100      //# città: non necessario per i capoluoghi
+CONFIG                  1        //Circle: 0, Square: 1
+N_INDIVIDUALS           300    
+N_GENERATIONS           5000
+P                       1.5      //pressione genetica
+PROB_CROSSOVER          0.7
+PROB_MUTATION           0.1
+
+ENDINPUT
